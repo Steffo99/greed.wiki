@@ -9,3 +9,4 @@ Products should have 4 attributes: **name**, **description**, **image** and **pr
 * Manual (add credit to your greed account using cash)
 * Credit Card (using [Stripe](https://stripe.com/) and [Telegram Payments](https://core.telegram.org/bots/payments))
 * Bitcoin, Litecoin and Ethereum (using [Coinbase](https://www.coinbase.com/))
+* [Paypal](https://www.paypal.com)
