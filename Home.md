@@ -21,6 +21,7 @@ Products should have 4 attributes: **name**, **description**, **image** and **pr
 - first_name varchar NOT NULL
 - last_name varchar
 - username varchar UNIQUE?
+
 _maybe use the list of transactions to calculate the current amount of credit?_
 
 ## Table "admins"
