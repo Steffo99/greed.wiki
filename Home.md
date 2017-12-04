@@ -36,8 +36,9 @@ _maybe use the list of transactions to calculate the current amount of credit?_
 - stock integer
 
 ## Table "transactions"
-- provider_id varchar PRIMARY KEY
+- transaction_id varchar PRIMARY KEY
 - provider varchar NOT NULL
+- provider_data text
 - info order_info
 - user REFERENCES users (id) NOT NULL
 - amount decimal(2) NOT NULL
