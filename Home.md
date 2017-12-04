@@ -10,3 +10,13 @@ Products should have 4 attributes: **name**, **description**, **image** and **pr
 * Credit Card (using [Stripe](https://stripe.com/) and [Telegram Payments](https://core.telegram.org/bots/payments))
 * Bitcoin, Litecoin and Ethereum (using [Coinbase](https://www.coinbase.com/))
 * [Paypal](https://www.paypal.com)
+
+# Database
+## Table "telegram_users"
+- id biginteger PRIMARY KEY
+- credit decimal(2) DEFAULT 0
+
+## Table "products"
+- product_name varchar PRIMARY KEY
+- price decimal(2) NOT NULL
+- stock DEFAULT 0
