@@ -12,11 +12,20 @@ Products should have 4 attributes: **name**, **description**, **image** and **pr
 * [Paypal](https://www.paypal.com)
 
 # Database
-## Table "telegram_users"
+## Table "users"
 - id biginteger PRIMARY KEY
 - credit decimal(2) DEFAULT 0
 
+## Table "admins"
+- user biginteger FOREIGN KEY (users)
+- _misc permissions_
+
 ## Table "products"
-- product_name varchar PRIMARY KEY
+- name varchar PRIMARY KEY
+- description text
 - price decimal(2) NOT NULL
-- stock DEFAULT 0
+- image varchar
+- stock integer
+
+## Table "transactions"
+- 
