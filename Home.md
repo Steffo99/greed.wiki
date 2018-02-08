@@ -19,21 +19,21 @@ Products should have 4 attributes: **name**, **description**, **image** and **pr
 todo
 
 # Menu structure
-* [ ] Admin menu
-  * [ ] Products
-    * [ ] Add product
-    * [ ] Edit product
+* [X] Admin menu
+  * [X] Products
+    * [X] Add product
+    * [X] Edit product
     * [ ] Delete product
   * [ ] Orders
   * [ ] Users
     * [ ] Add funds
     * [ ] Manual debt
-  * [ ] User menu
+  * [X] User menu
     * [ ] Order
       * [ ] Cart menu
     * [ ] Order status
-    * [ ] Add funds
-      * [ ] Cash
-      * [ ] Credit card
+    * [X] Add funds
+      * [X] Cash
+      * [X] Credit card
     * [ ] Transactions
 ```
