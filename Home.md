@@ -16,35 +16,24 @@ Products should have 4 attributes: **name**, **description**, **image** and **pr
 * [Paypal](https://www.paypal.com)
 
 # Database
-## Table "users"
-- id biginteger PRIMARY KEY
-- first_name varchar NOT NULL
-- last_name varchar
-- username varchar UNIQUE?
+todo
 
-_maybe use the list of transactions to calculate the current amount of credit?_
-
-## Table "admins"
-- user biginteger REFERENCES users (id)
-- _misc permissions_
-
-## Table "products"
-- name varchar PRIMARY KEY
-- description text
-- price decimal(2) NOT NULL
-- image varchar
-- stock integer
-
-## Table "transactions"
-- transaction_id varchar PRIMARY KEY
-- provider varchar NOT NULL
-- provider_data text
-- info order_info
-- user REFERENCES users (id) NOT NULL
-- amount decimal(2) NOT NULL
-- notes text
-
-### Domain "order_info"
-- name varchar
-- email varchar
-- address varchar
+# Menu structure
+* [ ] Admin menu
+  * [ ] Products
+    * [ ] Add product
+    * [ ] Edit product
+    * [ ] Delete product
+  * [ ] Orders
+  * [ ] Users
+    * [ ] Add funds
+    * [ ] Manual debt
+  * [ ] User menu
+    * [ ] Order
+      * [ ] Cart menu
+    * [ ] Order status
+    * [ ] Add funds
+      * [ ] Cash
+      * [ ] Credit card
+    * [ ] Transactions
+```
