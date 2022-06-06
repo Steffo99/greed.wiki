@@ -5,9 +5,9 @@ Welcome to the Greed documentation!
 You might find useful information on the following pages:
 
 - [Features](Features)
-- **Installation**
-  - [via Docker Engine](Installation-via-Docker-Engine)
-  - [via pip](Installation-via-pip)
+- [Installation via Docker Engine](Installation-via-Docker-Engine)
+- [Installation via pip](Installation-via-pip)
+- [Forks and customizations](Forks-and-customizations)
 
 ## Finals document
 
