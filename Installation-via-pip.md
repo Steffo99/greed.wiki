@@ -3,7 +3,7 @@ This installation procedure assumes you are on a Linux system, using `bash` and 
 ## Requirements
 
 * [Git](https://git-scm.com/)
-* [Python 3.6 (or higher)](https://www.python.org/)
+* [Python 3.8 (or higher)](https://www.python.org/)
 * An Internet connection
 * A Telegram bot token (obtainable at [@Botfather](https://t.me/Botfather))
 * A payment provider token (obtainable by [connecting a provider with your bot](https://t.me/Botfather))
