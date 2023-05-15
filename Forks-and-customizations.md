@@ -2,7 +2,7 @@
 
 This page attempts to document the most significant ones, and in no way constitutes an endorsement of any of them.
 
-If you decide to use them, **ensure they are trustworthy**!
+If you decide to use them, **make sure you trust the author**, I have ***absolutely nothing to do with them***!
 
 ## [DarrenWestwood/greed](https://github.com/DarrenWestwood/greed)
 
