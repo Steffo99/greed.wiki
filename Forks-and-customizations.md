@@ -4,6 +4,4 @@ This page attempts to document the most significant ones, and in no way constitu
 
 If you decide to use them, **make sure you trust the author**, I have ***absolutely nothing to do with them***!
 
-## [DarrenWestwood/greed](https://github.com/DarrenWestwood/greed)
-
-This fork includes Bitcoin support via a website named Blockonomics.
+*There currently are no forks I want to list here.*
